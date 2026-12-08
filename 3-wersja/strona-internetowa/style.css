@@ -1,3 +1,4 @@
+
 body {
     font-family: Arial, sans-serif;
     background-color: #808080;
@@ -18,11 +19,8 @@ h1 {
 }
 
 .glowna_grafika_musk {
-    position: absolute;
-    width: 350px;
-    top: 0;
-    right: 0;
-    margin: 25px 25px;
+    display: block;
+    margin: 20px auto;
     border-radius: 10px;
     border: 1px solid #d5d9e0;
 }
@@ -95,15 +93,6 @@ p{
     border-radius: 6px 30px 6px 30px;
 }
 
-body > img:not(.glowna_grafika_musk) {
-    filter: grayscale(50%);
-    border-radius: 15px;
-    position: absolute;
-    margin: 10px 10px;
-    top: 0;
-    right: 0;
-}
-
 .panel ul li {
     background-color: #F1E3D3;
 }
@@ -113,15 +102,23 @@ body > img:not(.glowna_grafika_musk) {
     background: linear-gradient(110deg, #ff0000, #ff02c8);
     padding: 15px;
     border-radius: 25px 0px 25px 0px;
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    margin-bottom: 100px;
-    margin-left: 100px;
+    margin-top: 20px;
     font-size: 15px;
 }
 
 p:has(.powrot) {
     background: none;
     box-shadow: none;
+}
+
+
+body > img {
+    display: inline-block;
+    width: 30%;
+    height: 250px;
+    object-fit: cover;
+    margin: 10px 1%;
+    filter: none;
+    border-radius: 15px;
+    border: 2px solid #e07832;
 }
